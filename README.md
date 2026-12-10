@@ -29,4 +29,4 @@ I build open-source software, mostly under [Receptron](https://github.com/recept
 
 ## Writing
 
-Articles, mostly in Japanese, on [Zenn](https://zenn.dev/isamua), and as a member of the [Singularity Society](https://singularitysociety.org) on its [Zenn publication](https://zenn.dev/singularity) and [note](https://note.com/singsoc).
+Articles, mostly in Japanese, on [Zenn](https://zenn.dev/isamua) and the [Singularity Society publication](https://zenn.dev/singularity) there. I also write most of the [Singularity Society](https://singularitysociety.org) website and its [note](https://note.com/singsoc).
