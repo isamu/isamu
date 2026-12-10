@@ -7,6 +7,7 @@ I build open-source tools for working with AI agents, mostly under [Receptron](h
 - **[MulmoTerminal](https://github.com/receptron/mulmoterminal)** — run Claude Code, Codex and other agent CLIs side by side in a browser terminal grid that shows which one needs you. `npx mulmoterminal@latest`
 - **[Centaur](https://github.com/receptron/centaur)** — a Claude Code plugin for building software fast and correct: evidence-first rules, a two-model review loop, and `/godmode`.
 - **[skllz](https://github.com/receptron/skllz)** — pick the skills you want from Claude Code plugins and skill repositories, one at a time, next to your own. `npx skllz tui`
+- **[ever-better](https://github.com/isamu/ever-better)** — make an existing codebase one that can only get better: it installs the missing quality tooling, records today's violations as a ceiling that can fall but never rise, and works the backlog down one rule per pull request. [Article (Japanese)](https://zenn.dev/singularity/articles/ever-better-pm2)
 - **[gatecrasher](https://github.com/receptron/gatecrasher)** — define who can do what, then prove your app enforces it, at every entry point and in every PR.
 - **[chaff](https://github.com/isamu/lab)** — a prose linter for English and Japanese that finds what makes writing hard to read and never rewrites it. A CLI or a Claude Code skill.
 
@@ -27,6 +28,10 @@ I build open-source tools for working with AI agents, mostly under [Receptron](h
 - **[GraphAI](https://github.com/receptron/graphai)** — describe an agentic workflow as a dataflow graph in YAML or JSON, and run it. [graphai.info](https://graphai.info) · GUI editor: [grapys](https://github.com/receptron/grapys)
 - **[@receptron/laya](https://github.com/receptron/laya)** — run Laya, an open-source System-1 decision model, from Node.js via ONNX Runtime.
 - **[SlashGPT](https://github.com/receptron/SlashGPT)** — our earlier LLM-agent playground: a new agent is a manifest file, and `/name` switches between them.
+
+## Beyond AI
+
+- **[OwnPlate](https://github.com/Nakajima-Foundation/ownplate)** — an open-source take-out ordering service: restaurants create their own menu and order page, and pay only the card fee. Firebase, Vue and Stripe.
 
 ## Writing
 
