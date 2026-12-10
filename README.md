@@ -32,7 +32,9 @@ I build open-source tools for working with AI agents, mostly under [Receptron](h
 ## Beyond AI
 
 - **[OwnPlate](https://github.com/Nakajima-Foundation/ownplate)** — an open-source take-out ordering service: restaurants create their own menu and order page, and pay only the card fee. Firebase, Vue and Stripe.
+- **[総理の１年](https://isamu.github.io/sori/)** (A Prime Minister's First Year) — the first year in office of each Japanese prime minister since March 11, 2011, drawn as a GitHub contribution graph: one hour of official duties is one commit. ([source](https://github.com/isamu/sori))
+- **[tax-answer.net](https://tax-answer.net/)** — a Japanese tax simulator: from a salary to take-home pay, income and resident tax, social insurance, the employer's share, and where the tax goes. Also a [furusato nōzei limit calculator for the self-employed](https://tax-answer.net/furusato/).
 
 ## Writing
 
-Articles, mostly in Japanese, on [Zenn](https://zenn.dev/isamua) and in the [Singularity Society](https://zenn.dev/singularity) publication.
+Articles, mostly in Japanese, on [Zenn](https://zenn.dev/isamua), and as a member of the [Singularity Society](https://singularitysociety.org) on its [Zenn publication](https://zenn.dev/singularity) and [note](https://note.com/singsoc).
